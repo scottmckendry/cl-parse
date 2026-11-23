@@ -14,7 +14,7 @@ jobs:
         with:
           go-version: 1.25
       - name: Install Nix
-        uses: DeterminateSystems/nix-installer-action@main
+        uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590 # main
       - name: Nix build (flake default)
         run: nix build .#default
       - name: Test
